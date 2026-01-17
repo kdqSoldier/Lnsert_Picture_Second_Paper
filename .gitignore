@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pix2Text / OCR outputs
+output/
+results/
+tmp/
+data4000year/
+new_data/
+rms_data/
+数据汇总/
+
+# Large data / models (按需)
+*.onnx
+*.pth
+*.pt
+*.grd
+*.xlsx
+*.zip
+*.psd

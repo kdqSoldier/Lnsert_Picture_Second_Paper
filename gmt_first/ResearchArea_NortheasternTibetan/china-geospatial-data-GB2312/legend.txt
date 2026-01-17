@@ -1,0 +1,2 @@
+        S 0.25c v0.1i+a40+e 0.25i magenta 0.25p 0.8c GPS速度场
+        S 0.25c - 0.5c - 0.25p,- 0.8c dashline

@@ -1,0 +1,3 @@
+# Euler pole parameters
+# Lat(deg), Long(deg), Omega(deg/Myr), Sigma Lat, Sigma Long, Sigma Omega
+-34.740100, -73.905800, 1.071500, 0.139860, 0.193790, 0.086865

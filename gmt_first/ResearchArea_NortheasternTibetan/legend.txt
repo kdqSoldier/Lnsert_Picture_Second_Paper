@@ -1,0 +1,2 @@
+S 0.25c v0.1i+a40+e 0.25i 58/95/205 0.3p,58/95/205 0.8c GNSS Velocity
+S 0.25c - 0.6c - 0.8p,- 0.8c Swath Profile

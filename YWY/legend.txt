@@ -1,0 +1,2 @@
+S 0.3c t 0.5c blue 0.3p 0.5c Bedrock Stations    
+S 0.3c s 0.5c red 0.3p 0.5c Soil Stations    
